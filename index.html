@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mythical Racing World</title>
+
+    <!-- CONNECT CSS -->
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div id="game">
+
+        <div id="hud">
+            <div class="hud-panel brand">
+                MYTHICAL RACING WORLD
+                <h2>🏎️ ENCHANTED FOREST GP</h2>
+            </div>
+
+            <div class="hud-panel">
+                <h2>SPEED</h2>
+                <p><span id="speed">000</span> KM/H</p>
+                <h2>GEAR</h2>
+                <p id="gear">N</p>
+            </div>
+
+            <div class="hud-panel">
+                <h2>LAP</h2>
+                <p id="lap">1/3</p>
+                <h2>POSITION</h2>
+                <p id="position">1/3</p>
+            </div>
+
+            <div class="hud-panel">
+                <h2>LAP TIME</h2>
+                <p id="lapTime">00:00.00</p>
+                <h2>BEST LAP</h2>
+                <p id="bestLap">--:--.--</p>
+            </div>
+        </div>
+
+        <div id="countdown">3</div>
+        <div id="message">GET READY!</div>
+
+        <div id="startScreen" class="screen">
+            <div class="menu-box">
+                <h1>MYTHICAL RACING WORLD</h1>
+                <p>Race through the enchanted forest!</p>
+                <p>Discover magical crystals and conquer the circuit.</p>
+                <button id="startBtn">START RACE</button>
+            </div>
+        </div>
+
+        <div id="pauseScreen" class="screen hidden">
+            <div class="menu-box">
+                <h1>RACE PAUSED</h1>
+                <button id="resumeBtn">RESUME</button>
+                <button id="restartBtn">RESTART</button>
+            </div>
+        </div>
+
+        <div id="finishScreen" class="screen hidden">
+            <div class="menu-box">
+                <h1 id="finishTitle">YOU FINISHED!</h1>
+                <p id="finishText">Great racing!</p>
+                <p>Best lap: <span id="finishBest"></span></p>
+                <button id="raceAgainBtn">RACE AGAIN</button>
+            </div>
+        </div>
+
+        <button id="pauseBtn">PAUSE</button>
+    </div>
+
+    <script type="module" src="./game.js"></script>
+</body>
+</html>
