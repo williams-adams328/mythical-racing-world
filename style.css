@@ -177,3 +177,6 @@ button:hover {
         font-size: 13px;
     }
 }
+.menu-box h1 {
+    text-shadow: 0 0 12px #00eaff;
+}
